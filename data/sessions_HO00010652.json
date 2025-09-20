@@ -1,0 +1,4327 @@
+[
+  {
+    "id": 73904,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=73904"
+  },
+  {
+    "id": 73518,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:50:00",
+    "utcDate": "2025-09-25T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=73518"
+  },
+  {
+    "id": 73519,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:50:00",
+    "utcDate": "2025-09-26T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=73519"
+  },
+  {
+    "id": 73959,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:50:00",
+    "utcDate": "2025-09-27T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=73959"
+  },
+  {
+    "id": 73919,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:50:00",
+    "utcDate": "2025-09-28T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=73919"
+  },
+  {
+    "id": 74081,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-29T20:50:00",
+    "utcDate": "2025-09-29T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=74081"
+  },
+  {
+    "id": 74105,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-30T20:50:00",
+    "utcDate": "2025-09-30T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=74105"
+  },
+  {
+    "id": 74140,
+    "cinemaId": "ARNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-10-01T20:50:00",
+    "utcDate": "2025-10-01T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "ARN",
+    "link": "/orders/tickets?cinemaId=ARNCIN&sessionId=74140"
+  },
+  {
+    "id": 331086,
+    "cinemaId": "BANKTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BAN",
+    "link": "/orders/tickets?cinemaId=BANKTN&sessionId=331086"
+  },
+  {
+    "id": 331087,
+    "cinemaId": "BANKTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BAN",
+    "link": "/orders/tickets?cinemaId=BANKTN&sessionId=331087"
+  },
+  {
+    "id": 331610,
+    "cinemaId": "BANKTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:00:00",
+    "utcDate": "2025-09-27T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BAN",
+    "link": "/orders/tickets?cinemaId=BANKTN&sessionId=331610"
+  },
+  {
+    "id": 331650,
+    "cinemaId": "BANKTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:00:00",
+    "utcDate": "2025-09-28T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BAN",
+    "link": "/orders/tickets?cinemaId=BANKTN&sessionId=331650"
+  },
+  {
+    "id": 346778,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T00:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346778"
+  },
+  {
+    "id": 346779,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346779"
+  },
+  {
+    "id": 346747,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346747"
+  },
+  {
+    "id": 346397,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346397"
+  },
+  {
+    "id": 346852,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T10:00:00",
+    "utcDate": "2025-09-26T00:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346852"
+  },
+  {
+    "id": 346879,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:45:00",
+    "utcDate": "2025-09-26T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346879"
+  },
+  {
+    "id": 346891,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346891"
+  },
+  {
+    "id": 346398,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346398"
+  },
+  {
+    "id": 346928,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T17:45:00",
+    "utcDate": "2025-09-27T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346928"
+  },
+  {
+    "id": 346940,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:00:00",
+    "utcDate": "2025-09-27T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346940"
+  },
+  {
+    "id": 346943,
+    "cinemaId": "BELCON",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:15:00",
+    "utcDate": "2025-09-27T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BEL",
+    "link": "/orders/tickets?cinemaId=BELCON&sessionId=346943"
+  },
+  {
+    "id": 245872,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:30:00",
+    "utcDate": "2025-09-24T22:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245872"
+  },
+  {
+    "id": 245893,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:30:00",
+    "utcDate": "2025-09-25T07:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245893"
+  },
+  {
+    "id": 246206,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:15:00",
+    "utcDate": "2025-09-25T10:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=246206"
+  },
+  {
+    "id": 245555,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245555"
+  },
+  {
+    "id": 245556,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245556"
+  },
+  {
+    "id": 246060,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:00:00",
+    "utcDate": "2025-09-27T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=246060"
+  },
+  {
+    "id": 246145,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:00:00",
+    "utcDate": "2025-09-28T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=246145"
+  },
+  {
+    "id": 245896,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-29T21:00:00",
+    "utcDate": "2025-09-29T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245896"
+  },
+  {
+    "id": 245965,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-30T21:00:00",
+    "utcDate": "2025-09-30T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=245965"
+  },
+  {
+    "id": 246000,
+    "cinemaId": "BMWCIN",
+    "movieId": "HO00010652",
+    "date": "2025-10-01T21:00:00",
+    "utcDate": "2025-10-01T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "BMW",
+    "link": "/orders/tickets?cinemaId=BMWCIN&sessionId=246000"
+  },
+  {
+    "id": 271910,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T09:30:00",
+    "utcDate": "2025-09-25T01:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271910"
+  },
+  {
+    "id": 271688,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271688"
+  },
+  {
+    "id": 271697,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T13:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271697"
+  },
+  {
+    "id": 271630,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271630"
+  },
+  {
+    "id": 271635,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T13:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271635"
+  },
+  {
+    "id": 271727,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271727"
+  },
+  {
+    "id": 271737,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:00:00",
+    "utcDate": "2025-09-27T13:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271737"
+  },
+  {
+    "id": 271771,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T18:00:00",
+    "utcDate": "2025-09-28T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271771"
+  },
+  {
+    "id": 271781,
+    "cinemaId": "BOOGDN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:00:00",
+    "utcDate": "2025-09-28T13:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "BOO",
+    "link": "/orders/tickets?cinemaId=BOOGDN&sessionId=271781"
+  },
+  {
+    "id": 30240,
+    "cinemaId": "BUNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:40:00",
+    "utcDate": "2025-09-25T12:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BUN",
+    "link": "/orders/tickets?cinemaId=BUNCIN&sessionId=30240"
+  },
+  {
+    "id": 30282,
+    "cinemaId": "BUNCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:40:00",
+    "utcDate": "2025-09-26T12:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "BUN",
+    "link": "/orders/tickets?cinemaId=BUNCIN&sessionId=30282"
+  },
+  {
+    "id": 501188,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T02:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 02",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501188"
+  },
+  {
+    "id": 501208,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T13:30:00",
+    "utcDate": "2025-09-25T05:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 02",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501208"
+  },
+  {
+    "id": 501240,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T16:30:00",
+    "utcDate": "2025-09-25T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501240"
+  },
+  {
+    "id": 501209,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:00:00",
+    "utcDate": "2025-09-25T09:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 02",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501209"
+  },
+  {
+    "id": 501187,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T09:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501187"
+  },
+  {
+    "id": 501239,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:00:00",
+    "utcDate": "2025-09-25T12:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501239"
+  },
+  {
+    "id": 501210,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T12:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 02",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501210"
+  },
+  {
+    "id": 500724,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=500724"
+  },
+  {
+    "id": 501322,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T10:00:00",
+    "utcDate": "2025-09-26T02:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 09",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501322"
+  },
+  {
+    "id": 501296,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T16:30:00",
+    "utcDate": "2025-09-26T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501296"
+  },
+  {
+    "id": 501299,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:45:00",
+    "utcDate": "2025-09-26T09:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501299"
+  },
+  {
+    "id": 501327,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T19:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501327"
+  },
+  {
+    "id": 501310,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:00:00",
+    "utcDate": "2025-09-26T12:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501310"
+  },
+  {
+    "id": 500725,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=500725"
+  },
+  {
+    "id": 501328,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T10:00:00",
+    "utcDate": "2025-09-27T02:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501328"
+  },
+  {
+    "id": 501357,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T16:30:00",
+    "utcDate": "2025-09-27T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501357"
+  },
+  {
+    "id": 501359,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T17:45:00",
+    "utcDate": "2025-09-27T09:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501359"
+  },
+  {
+    "id": 501370,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:00:00",
+    "utcDate": "2025-09-27T12:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501370"
+  },
+  {
+    "id": 501378,
+    "cinemaId": "CAROUS",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:15:00",
+    "utcDate": "2025-09-27T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtreme 01",
+    "operator": "CAR",
+    "link": "/orders/tickets?cinemaId=CAROUS&sessionId=501378"
+  },
+  {
+    "id": 263763,
+    "cinemaId": "CHARLE",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "CHA",
+    "link": "/orders/tickets?cinemaId=CHARLE&sessionId=263763"
+  },
+  {
+    "id": 314061,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:00:00",
+    "utcDate": "2025-09-24T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314061"
+  },
+  {
+    "id": 314062,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T11:40:00",
+    "utcDate": "2025-09-25T01:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314062"
+  },
+  {
+    "id": 314154,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:30:00",
+    "utcDate": "2025-09-25T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314154"
+  },
+  {
+    "id": 314059,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314059"
+  },
+  {
+    "id": 314073,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314073"
+  },
+  {
+    "id": 313530,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=313530"
+  },
+  {
+    "id": 314244,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T08:00:00",
+    "utcDate": "2025-09-25T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314244"
+  },
+  {
+    "id": 314243,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T11:40:00",
+    "utcDate": "2025-09-26T01:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314243"
+  },
+  {
+    "id": 314060,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:45:00",
+    "utcDate": "2025-09-26T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=314060"
+  },
+  {
+    "id": 313531,
+    "cinemaId": "CHDSTN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "CDS",
+    "link": "/orders/tickets?cinemaId=CHDSTN&sessionId=313531"
+  },
+  {
+    "id": 312675,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T15:15:00",
+    "utcDate": "2025-09-25T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312675"
+  },
+  {
+    "id": 312647,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:40:00",
+    "utcDate": "2025-09-25T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312647"
+  },
+  {
+    "id": 312701,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T15:15:00",
+    "utcDate": "2025-09-26T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312701"
+  },
+  {
+    "id": 312716,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:40:00",
+    "utcDate": "2025-09-26T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312716"
+  },
+  {
+    "id": 312741,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T15:30:00",
+    "utcDate": "2025-09-27T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312741"
+  },
+  {
+    "id": 312756,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:40:00",
+    "utcDate": "2025-09-27T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312756"
+  },
+  {
+    "id": 312806,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T15:15:00",
+    "utcDate": "2025-09-28T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312806"
+  },
+  {
+    "id": 312798,
+    "cinemaId": "CHWOOD",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:40:00",
+    "utcDate": "2025-09-28T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "CHW",
+    "link": "/orders/tickets?cinemaId=CHWOOD&sessionId=312798"
+  },
+  {
+    "id": 70540,
+    "cinemaId": "CROCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:45:00",
+    "utcDate": "2025-09-25T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "CRO",
+    "link": "/orders/tickets?cinemaId=CROCIN&sessionId=70540"
+  },
+  {
+    "id": 293444,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:30:00",
+    "utcDate": "2025-09-25T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293444"
+  },
+  {
+    "id": 293452,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:15:00",
+    "utcDate": "2025-09-25T04:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293452"
+  },
+  {
+    "id": 293459,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293459"
+  },
+  {
+    "id": 293468,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293468"
+  },
+  {
+    "id": 293409,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T10:30:00",
+    "utcDate": "2025-09-26T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293409"
+  },
+  {
+    "id": 293417,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T14:15:00",
+    "utcDate": "2025-09-26T04:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293417"
+  },
+  {
+    "id": 293424,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293424"
+  },
+  {
+    "id": 293434,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:30:00",
+    "utcDate": "2025-09-26T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293434"
+  },
+  {
+    "id": 293506,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:30:00",
+    "utcDate": "2025-09-27T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293506"
+  },
+  {
+    "id": 293531,
+    "cinemaId": "CWFFLD",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:30:00",
+    "utcDate": "2025-09-28T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "CWF",
+    "link": "/orders/tickets?cinemaId=CWFFLD&sessionId=293531"
+  },
+  {
+    "id": 141685,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:15:00",
+    "utcDate": "2025-09-24T22:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141685"
+  },
+  {
+    "id": 141683,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:00:00",
+    "utcDate": "2025-09-25T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141683"
+  },
+  {
+    "id": 141655,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:30:00",
+    "utcDate": "2025-09-25T07:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141655"
+  },
+  {
+    "id": 141394,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141394"
+  },
+  {
+    "id": 141656,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:30:00",
+    "utcDate": "2025-09-26T07:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141656"
+  },
+  {
+    "id": 141395,
+    "cinemaId": "DOCCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "DOC",
+    "link": "/orders/tickets?cinemaId=DOCCIN&sessionId=141395"
+  },
+  {
+    "id": 422693,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T00:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 07",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422693"
+  },
+  {
+    "id": 422692,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T13:30:00",
+    "utcDate": "2025-09-25T03:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 07",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422692"
+  },
+  {
+    "id": 422691,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:10:00",
+    "utcDate": "2025-09-25T07:10:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 07",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422691"
+  },
+  {
+    "id": 422046,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:45:00",
+    "utcDate": "2025-09-25T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 07",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422046"
+  },
+  {
+    "id": 422047,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:45:00",
+    "utcDate": "2025-09-26T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 07",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422047"
+  },
+  {
+    "id": 422942,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:45:00",
+    "utcDate": "2025-09-27T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422942"
+  },
+  {
+    "id": 422904,
+    "cinemaId": "EASTLN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:45:00",
+    "utcDate": "2025-09-28T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "EAS",
+    "link": "/orders/tickets?cinemaId=EASTLN&sessionId=422904"
+  },
+  {
+    "id": 213623,
+    "cinemaId": "FHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T16:15:00",
+    "utcDate": "2025-09-25T06:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "FHL",
+    "link": "/orders/tickets?cinemaId=FHLCIN&sessionId=213623"
+  },
+  {
+    "id": 213202,
+    "cinemaId": "FHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "FHL",
+    "link": "/orders/tickets?cinemaId=FHLCIN&sessionId=213202"
+  },
+  {
+    "id": 213203,
+    "cinemaId": "FHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:30:00",
+    "utcDate": "2025-09-26T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "FHL",
+    "link": "/orders/tickets?cinemaId=FHLCIN&sessionId=213203"
+  },
+  {
+    "id": 213585,
+    "cinemaId": "FHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:30:00",
+    "utcDate": "2025-09-27T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "FHL",
+    "link": "/orders/tickets?cinemaId=FHLCIN&sessionId=213585"
+  },
+  {
+    "id": 213614,
+    "cinemaId": "FHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:30:00",
+    "utcDate": "2025-09-28T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "FHL",
+    "link": "/orders/tickets?cinemaId=FHLCIN&sessionId=213614"
+  },
+  {
+    "id": 336785,
+    "cinemaId": "FRANKS",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "FRA",
+    "link": "/orders/tickets?cinemaId=FRANKS&sessionId=336785"
+  },
+  {
+    "id": 336786,
+    "cinemaId": "FRANKS",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "FRA",
+    "link": "/orders/tickets?cinemaId=FRANKS&sessionId=336786"
+  },
+  {
+    "id": 121906,
+    "cinemaId": "GHLCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 3",
+    "operator": "GHL",
+    "link": "/orders/tickets?cinemaId=GHLCIN&sessionId=121906"
+  },
+  {
+    "id": 283294,
+    "cinemaId": "GRENSB",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "GRE",
+    "link": "/orders/tickets?cinemaId=GRENSB&sessionId=283294"
+  },
+  {
+    "id": 283373,
+    "cinemaId": "GRENSB",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:30:00",
+    "utcDate": "2025-09-26T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "GRE",
+    "link": "/orders/tickets?cinemaId=GRENSB&sessionId=283373"
+  },
+  {
+    "id": 518229,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:00:00",
+    "utcDate": "2025-09-24T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518229"
+  },
+  {
+    "id": 518231,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:00:00",
+    "utcDate": "2025-09-25T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518231"
+  },
+  {
+    "id": 518228,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:40:00",
+    "utcDate": "2025-09-25T07:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518228"
+  },
+  {
+    "id": 517683,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=517683"
+  },
+  {
+    "id": 518280,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T08:00:00",
+    "utcDate": "2025-09-25T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518280"
+  },
+  {
+    "id": 518282,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T14:00:00",
+    "utcDate": "2025-09-26T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518282"
+  },
+  {
+    "id": 518267,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:40:00",
+    "utcDate": "2025-09-26T07:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=518267"
+  },
+  {
+    "id": 517684,
+    "cinemaId": "HIGPNT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 06",
+    "operator": "HIG",
+    "link": "/orders/tickets?cinemaId=HIGPNT&sessionId=517684"
+  },
+  {
+    "id": 12083,
+    "cinemaId": "IPSCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T09:30:00",
+    "utcDate": "2025-09-24T23:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "GL"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "IPS",
+    "link": "/orders/tickets?cinemaId=IPSCIN&sessionId=12083"
+  },
+  {
+    "id": 12081,
+    "cinemaId": "IPSCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "GL"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "IPS",
+    "link": "/orders/tickets?cinemaId=IPSCIN&sessionId=12081"
+  },
+  {
+    "id": 79045,
+    "cinemaId": "KYPCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T11:15:00",
+    "utcDate": "2025-09-25T03:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 02",
+    "operator": "KYP",
+    "link": "/orders/tickets?cinemaId=KYPCIN&sessionId=79045"
+  },
+  {
+    "id": 79199,
+    "cinemaId": "KYPCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:30:00",
+    "utcDate": "2025-09-25T09:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "KYP",
+    "link": "/orders/tickets?cinemaId=KYPCIN&sessionId=79199"
+  },
+  {
+    "id": 78699,
+    "cinemaId": "KYPCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "KYP",
+    "link": "/orders/tickets?cinemaId=KYPCIN&sessionId=78699"
+  },
+  {
+    "id": 43468,
+    "cinemaId": "MIDCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MID",
+    "link": "/orders/tickets?cinemaId=MIDCIN&sessionId=43468"
+  },
+  {
+    "id": 43921,
+    "cinemaId": "MIDCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MID",
+    "link": "/orders/tickets?cinemaId=MIDCIN&sessionId=43921"
+  },
+  {
+    "id": 43962,
+    "cinemaId": "MIDCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:15:00",
+    "utcDate": "2025-09-27T13:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MID",
+    "link": "/orders/tickets?cinemaId=MIDCIN&sessionId=43962"
+  },
+  {
+    "id": 137426,
+    "cinemaId": "MILENM",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:45:00",
+    "utcDate": "2025-09-25T12:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "MIL",
+    "link": "/orders/tickets?cinemaId=MILENM&sessionId=137426"
+  },
+  {
+    "id": 318846,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:30:00",
+    "utcDate": "2025-09-24T22:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318846"
+  },
+  {
+    "id": 318913,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T12:00:00",
+    "utcDate": "2025-09-25T02:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318913"
+  },
+  {
+    "id": 318914,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318914"
+  },
+  {
+    "id": 318556,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318556"
+  },
+  {
+    "id": 318911,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318911"
+  },
+  {
+    "id": 318557,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:30:00",
+    "utcDate": "2025-09-26T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318557"
+  },
+  {
+    "id": 318980,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318980"
+  },
+  {
+    "id": 318993,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:30:00",
+    "utcDate": "2025-09-27T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=318993"
+  },
+  {
+    "id": 319024,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T18:00:00",
+    "utcDate": "2025-09-28T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=319024"
+  },
+  {
+    "id": 319036,
+    "cinemaId": "MTDRTT",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:30:00",
+    "utcDate": "2025-09-28T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "MTD",
+    "link": "/orders/tickets?cinemaId=MTDRTT&sessionId=319036"
+  },
+  {
+    "id": 410319,
+    "cinemaId": "NORTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:00:00",
+    "utcDate": "2025-09-25T10:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "NOR",
+    "link": "/orders/tickets?cinemaId=NORTHL&sessionId=410319"
+  },
+  {
+    "id": 409483,
+    "cinemaId": "NORTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 10",
+    "operator": "NOR",
+    "link": "/orders/tickets?cinemaId=NORTHL&sessionId=409483"
+  },
+  {
+    "id": 409484,
+    "cinemaId": "NORTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:45:00",
+    "utcDate": "2025-09-26T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 10",
+    "operator": "NOR",
+    "link": "/orders/tickets?cinemaId=NORTHL&sessionId=409484"
+  },
+  {
+    "id": 283296,
+    "cinemaId": "NWDCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "NWD",
+    "link": "/orders/tickets?cinemaId=NWDCIN&sessionId=283296"
+  },
+  {
+    "id": 359138,
+    "cinemaId": "PENRTH",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 09",
+    "operator": "PEN",
+    "link": "/orders/tickets?cinemaId=PENRTH&sessionId=359138"
+  },
+  {
+    "id": 359139,
+    "cinemaId": "PENRTH",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 09",
+    "operator": "PEN",
+    "link": "/orders/tickets?cinemaId=PENRTH&sessionId=359139"
+  },
+  {
+    "id": 262247,
+    "cinemaId": "REDCLF",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "RED",
+    "link": "/orders/tickets?cinemaId=REDCLF&sessionId=262247"
+  },
+  {
+    "id": 262249,
+    "cinemaId": "REDCLF",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "RED",
+    "link": "/orders/tickets?cinemaId=REDCLF&sessionId=262249"
+  },
+  {
+    "id": 262752,
+    "cinemaId": "REDCLF",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:00:00",
+    "utcDate": "2025-09-27T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "RED",
+    "link": "/orders/tickets?cinemaId=REDCLF&sessionId=262752"
+  },
+  {
+    "id": 262745,
+    "cinemaId": "REDCLF",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:00:00",
+    "utcDate": "2025-09-28T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "RED",
+    "link": "/orders/tickets?cinemaId=REDCLF&sessionId=262745"
+  },
+  {
+    "id": 287421,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287421"
+  },
+  {
+    "id": 287420,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T13:30:00",
+    "utcDate": "2025-09-25T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287420"
+  },
+  {
+    "id": 287419,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:00:00",
+    "utcDate": "2025-09-25T07:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287419"
+  },
+  {
+    "id": 287423,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T19:30:00",
+    "utcDate": "2025-09-25T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287423"
+  },
+  {
+    "id": 286792,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=286792"
+  },
+  {
+    "id": 286793,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:30:00",
+    "utcDate": "2025-09-26T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=286793"
+  },
+  {
+    "id": 287831,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:30:00",
+    "utcDate": "2025-09-27T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287831"
+  },
+  {
+    "id": 287796,
+    "cinemaId": "SLYCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:30:00",
+    "utcDate": "2025-09-28T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 08",
+    "operator": "SLY",
+    "link": "/orders/tickets?cinemaId=SLYCIN&sessionId=287796"
+  },
+  {
+    "id": 273277,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T11:00:00",
+    "utcDate": "2025-09-25T03:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273277"
+  },
+  {
+    "id": 273283,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:30:00",
+    "utcDate": "2025-09-25T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273283"
+  },
+  {
+    "id": 273279,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T10:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273279"
+  },
+  {
+    "id": 272951,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:45:00",
+    "utcDate": "2025-09-25T12:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=272951"
+  },
+  {
+    "id": 273310,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T10:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273310"
+  },
+  {
+    "id": 272952,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T20:45:00",
+    "utcDate": "2025-09-26T12:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=272952"
+  },
+  {
+    "id": 273390,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T10:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273390"
+  },
+  {
+    "id": 273397,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T20:45:00",
+    "utcDate": "2025-09-27T12:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273397"
+  },
+  {
+    "id": 273436,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T18:00:00",
+    "utcDate": "2025-09-28T10:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273436"
+  },
+  {
+    "id": 273442,
+    "cinemaId": "SOUTHL",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T20:45:00",
+    "utcDate": "2025-09-28T12:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 01",
+    "operator": "SOU",
+    "link": "/orders/tickets?cinemaId=SOUTHL&sessionId=273442"
+  },
+  {
+    "id": 249173,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:30:00",
+    "utcDate": "2025-09-24T22:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249173"
+  },
+  {
+    "id": 249216,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:30:00",
+    "utcDate": "2025-09-24T22:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249216"
+  },
+  {
+    "id": 249214,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T12:00:00",
+    "utcDate": "2025-09-25T02:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249214"
+  },
+  {
+    "id": 249217,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:30:00",
+    "utcDate": "2025-09-25T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249217"
+  },
+  {
+    "id": 249161,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249161"
+  },
+  {
+    "id": 248861,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=248861"
+  },
+  {
+    "id": 249234,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249234"
+  },
+  {
+    "id": 248862,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:30:00",
+    "utcDate": "2025-09-26T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=248862"
+  },
+  {
+    "id": 249301,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249301"
+  },
+  {
+    "id": 249312,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:30:00",
+    "utcDate": "2025-09-27T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249312"
+  },
+  {
+    "id": 249343,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T18:00:00",
+    "utcDate": "2025-09-28T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 3",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249343"
+  },
+  {
+    "id": 249354,
+    "cinemaId": "SUNBNK",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:30:00",
+    "utcDate": "2025-09-28T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 7",
+    "operator": "SUN",
+    "link": "/orders/tickets?cinemaId=SUNBNK&sessionId=249354"
+  },
+  {
+    "id": 275197,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:00:00",
+    "utcDate": "2025-09-24T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275197"
+  },
+  {
+    "id": 275195,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:00:00",
+    "utcDate": "2025-09-25T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275195"
+  },
+  {
+    "id": 275192,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:40:00",
+    "utcDate": "2025-09-25T07:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275192"
+  },
+  {
+    "id": 275537,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275537"
+  },
+  {
+    "id": 274720,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=274720"
+  },
+  {
+    "id": 275535,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 05",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275535"
+  },
+  {
+    "id": 275222,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T14:00:00",
+    "utcDate": "2025-09-26T04:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275222"
+  },
+  {
+    "id": 275223,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:40:00",
+    "utcDate": "2025-09-26T07:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=275223"
+  },
+  {
+    "id": 274721,
+    "cinemaId": "TAYLOR",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "TAY",
+    "link": "/orders/tickets?cinemaId=TAYLOR&sessionId=274721"
+  },
+  {
+    "id": 378330,
+    "cinemaId": "TTPLZA",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "TTP",
+    "link": "/orders/tickets?cinemaId=TTPLZA&sessionId=378330"
+  },
+  {
+    "id": 378331,
+    "cinemaId": "TTPLZA",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "TTP",
+    "link": "/orders/tickets?cinemaId=TTPLZA&sessionId=378331"
+  },
+  {
+    "id": 172706,
+    "cinemaId": "TWDCTY",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:50:00",
+    "utcDate": "2025-09-25T10:50:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "TWD",
+    "link": "/orders/tickets?cinemaId=TWDCTY&sessionId=172706"
+  },
+  {
+    "id": 363321,
+    "cinemaId": "VGDCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:30:00",
+    "utcDate": "2025-09-25T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "VGD",
+    "link": "/orders/tickets?cinemaId=VGDCIN&sessionId=363321"
+  },
+  {
+    "id": 41806,
+    "cinemaId": "WARCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:00:00",
+    "utcDate": "2025-09-25T13:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 09",
+    "operator": "WAR",
+    "link": "/orders/tickets?cinemaId=WARCIN&sessionId=41806"
+  },
+  {
+    "id": 41807,
+    "cinemaId": "WARCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:00:00",
+    "utcDate": "2025-09-26T13:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 09",
+    "operator": "WAR",
+    "link": "/orders/tickets?cinemaId=WARCIN&sessionId=41807"
+  },
+  {
+    "id": 359033,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:00:00",
+    "utcDate": "2025-09-24T22:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "sellingFast": true,
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359033"
+  },
+  {
+    "id": 359003,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:15:00",
+    "utcDate": "2025-09-24T22:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359003"
+  },
+  {
+    "id": 359095,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:30:00",
+    "utcDate": "2025-09-24T22:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359095"
+  },
+  {
+    "id": 359019,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T11:45:00",
+    "utcDate": "2025-09-25T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359019"
+  },
+  {
+    "id": 359016,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:15:00",
+    "utcDate": "2025-09-25T04:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359016"
+  },
+  {
+    "id": 359098,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:30:00",
+    "utcDate": "2025-09-25T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359098"
+  },
+  {
+    "id": 358981,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358981"
+  },
+  {
+    "id": 359017,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359017"
+  },
+  {
+    "id": 359065,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:10:00",
+    "utcDate": "2025-09-25T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359065"
+  },
+  {
+    "id": 359556,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T20:40:00",
+    "utcDate": "2025-09-25T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359556"
+  },
+  {
+    "id": 358980,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:10:00",
+    "utcDate": "2025-09-25T11:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358980"
+  },
+  {
+    "id": 358627,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358627"
+  },
+  {
+    "id": 358979,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358979"
+  },
+  {
+    "id": 359064,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:40:00",
+    "utcDate": "2025-09-25T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359064"
+  },
+  {
+    "id": 359040,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:45:00",
+    "utcDate": "2025-09-26T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359040"
+  },
+  {
+    "id": 359488,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T19:30:00",
+    "utcDate": "2025-09-26T09:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359488"
+  },
+  {
+    "id": 358628,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358628"
+  },
+  {
+    "id": 359529,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:40:00",
+    "utcDate": "2025-09-26T11:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359529"
+  },
+  {
+    "id": 359565,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359565"
+  },
+  {
+    "id": 359564,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:30:00",
+    "utcDate": "2025-09-27T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359564"
+  },
+  {
+    "id": 430426,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T09:30:00",
+    "utcDate": "2025-09-24T23:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 12",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430426"
+  },
+  {
+    "id": 429973,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 12",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=429973"
+  },
+  {
+    "id": 429527,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=429527"
+  },
+  {
+    "id": 430014,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T18:00:00",
+    "utcDate": "2025-09-26T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 12",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430014"
+  },
+  {
+    "id": 429528,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:30:00",
+    "utcDate": "2025-09-26T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=429528"
+  },
+  {
+    "id": 430150,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T18:00:00",
+    "utcDate": "2025-09-27T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430150"
+  },
+  {
+    "id": 430168,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-27T21:30:00",
+    "utcDate": "2025-09-27T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430168"
+  },
+  {
+    "id": 430220,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T18:00:00",
+    "utcDate": "2025-09-28T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430220"
+  },
+  {
+    "id": 430238,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-28T21:30:00",
+    "utcDate": "2025-09-28T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430238"
+  },
+  {
+    "id": 430279,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-29T18:00:00",
+    "utcDate": "2025-09-29T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430279"
+  },
+  {
+    "id": 430297,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-29T21:30:00",
+    "utcDate": "2025-09-29T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430297"
+  },
+  {
+    "id": 430343,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-30T18:00:00",
+    "utcDate": "2025-09-30T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430343"
+  },
+  {
+    "id": 430362,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-09-30T21:30:00",
+    "utcDate": "2025-09-30T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430362"
+  },
+  {
+    "id": 430401,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-10-01T18:00:00",
+    "utcDate": "2025-10-01T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430401"
+  },
+  {
+    "id": 430420,
+    "cinemaId": "WETHER",
+    "movieId": "HO00010652",
+    "date": "2025-10-01T21:30:00",
+    "utcDate": "2025-10-01T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WET",
+    "link": "/orders/tickets?cinemaId=WETHER&sessionId=430420"
+  },
+  {
+    "id": 338556,
+    "cinemaId": "WGHMAL",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T19:40:00",
+    "utcDate": "2025-09-25T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WGH",
+    "link": "/orders/tickets?cinemaId=WGHMAL&sessionId=338556"
+  },
+  {
+    "id": 334751,
+    "cinemaId": "WODENP",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T10:00:00",
+    "utcDate": "2025-09-25T00:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 03",
+    "operator": "WOD",
+    "link": "/orders/tickets?cinemaId=WODENP&sessionId=334751"
+  },
+  {
+    "id": 334752,
+    "cinemaId": "WODENP",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "WOD",
+    "link": "/orders/tickets?cinemaId=WODENP&sessionId=334752"
+  },
+  {
+    "id": 334487,
+    "cinemaId": "WODENP",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "WOD",
+    "link": "/orders/tickets?cinemaId=WODENP&sessionId=334487"
+  },
+  {
+    "id": 334753,
+    "cinemaId": "WODENP",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T17:45:00",
+    "utcDate": "2025-09-26T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "WOD",
+    "link": "/orders/tickets?cinemaId=WODENP&sessionId=334753"
+  },
+  {
+    "id": 334488,
+    "cinemaId": "WODENP",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 04",
+    "operator": "WOD",
+    "link": "/orders/tickets?cinemaId=WODENP&sessionId=334488"
+  }
+]

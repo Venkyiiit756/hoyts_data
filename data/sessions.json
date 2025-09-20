@@ -1,0 +1,7652 @@
+[
+  {
+    "id": 358531,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-17T10:00:00",
+    "utcDate": "2025-09-17T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358531"
+  },
+  {
+    "id": 358511,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-17T10:00:00",
+    "utcDate": "2025-09-17T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC",
+      "PRAMS"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358511"
+  },
+  {
+    "id": 358512,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010303",
+    "date": "2025-09-17T10:00:00",
+    "utcDate": "2025-09-17T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358512"
+  },
+  {
+    "id": 358532,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-17T10:10:00",
+    "utcDate": "2025-09-17T00:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358532"
+  },
+  {
+    "id": 358533,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-17T10:15:00",
+    "utcDate": "2025-09-17T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358533"
+  },
+  {
+    "id": 358550,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-17T10:15:00",
+    "utcDate": "2025-09-17T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358550"
+  },
+  {
+    "id": 358637,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-17T10:15:00",
+    "utcDate": "2025-09-17T00:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358637"
+  },
+  {
+    "id": 358603,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-17T10:20:00",
+    "utcDate": "2025-09-17T00:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358603"
+  },
+  {
+    "id": 358513,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-17T10:50:00",
+    "utcDate": "2025-09-17T00:50:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358513"
+  },
+  {
+    "id": 358534,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-17T11:00:00",
+    "utcDate": "2025-09-17T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358534"
+  },
+  {
+    "id": 358515,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010303",
+    "date": "2025-09-17T12:30:00",
+    "utcDate": "2025-09-17T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358515"
+  },
+  {
+    "id": 358516,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-17T12:30:00",
+    "utcDate": "2025-09-17T02:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358516"
+  },
+  {
+    "id": 359023,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-17T12:30:00",
+    "utcDate": "2025-09-17T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359023"
+  },
+  {
+    "id": 358536,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007866",
+    "date": "2025-09-17T12:45:00",
+    "utcDate": "2025-09-17T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358536"
+  },
+  {
+    "id": 358551,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-17T12:45:00",
+    "utcDate": "2025-09-17T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358551"
+  },
+  {
+    "id": 358640,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-17T12:45:00",
+    "utcDate": "2025-09-17T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358640"
+  },
+  {
+    "id": 358517,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-17T13:30:00",
+    "utcDate": "2025-09-17T03:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358517"
+  },
+  {
+    "id": 358518,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-17T13:40:00",
+    "utcDate": "2025-09-17T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358518"
+  },
+  {
+    "id": 358537,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010330",
+    "date": "2025-09-17T13:40:00",
+    "utcDate": "2025-09-17T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358537"
+  },
+  {
+    "id": 358538,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-17T14:30:00",
+    "utcDate": "2025-09-17T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358538"
+  },
+  {
+    "id": 358539,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-17T15:00:00",
+    "utcDate": "2025-09-17T05:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358539"
+  },
+  {
+    "id": 358519,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010303",
+    "date": "2025-09-17T15:00:00",
+    "utcDate": "2025-09-17T05:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358519"
+  },
+  {
+    "id": 358520,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-17T15:15:00",
+    "utcDate": "2025-09-17T05:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358520"
+  },
+  {
+    "id": 358540,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-17T15:40:00",
+    "utcDate": "2025-09-17T05:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358540"
+  },
+  {
+    "id": 358553,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-17T15:45:00",
+    "utcDate": "2025-09-17T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358553"
+  },
+  {
+    "id": 358639,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-17T15:45:00",
+    "utcDate": "2025-09-17T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358639"
+  },
+  {
+    "id": 358541,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-17T16:00:00",
+    "utcDate": "2025-09-17T06:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358541"
+  },
+  {
+    "id": 358521,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-17T16:00:00",
+    "utcDate": "2025-09-17T06:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358521"
+  },
+  {
+    "id": 358522,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-17T16:35:00",
+    "utcDate": "2025-09-17T06:35:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358522"
+  },
+  {
+    "id": 358526,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-17T18:00:00",
+    "utcDate": "2025-09-17T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358526"
+  },
+  {
+    "id": 358543,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-17T18:00:00",
+    "utcDate": "2025-09-17T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358543"
+  },
+  {
+    "id": 358544,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-17T18:00:00",
+    "utcDate": "2025-09-17T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358544"
+  },
+  {
+    "id": 358610,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-17T18:00:00",
+    "utcDate": "2025-09-17T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358610"
+  },
+  {
+    "id": 358524,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-17T18:10:00",
+    "utcDate": "2025-09-17T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358524"
+  },
+  {
+    "id": 358542,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-17T18:10:00",
+    "utcDate": "2025-09-17T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358542"
+  },
+  {
+    "id": 358525,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-17T18:15:00",
+    "utcDate": "2025-09-17T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358525"
+  },
+  {
+    "id": 358545,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-17T18:30:00",
+    "utcDate": "2025-09-17T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358545"
+  },
+  {
+    "id": 355174,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-17T19:00:00",
+    "utcDate": "2025-09-17T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "GNO",
+      "SPECEVENT"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=355174"
+  },
+  {
+    "id": 358641,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-17T19:30:00",
+    "utcDate": "2025-09-17T09:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358641"
+  },
+  {
+    "id": 358527,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010642",
+    "date": "2025-09-17T20:20:00",
+    "utcDate": "2025-09-17T10:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358527"
+  },
+  {
+    "id": 358547,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-17T20:40:00",
+    "utcDate": "2025-09-17T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358547"
+  },
+  {
+    "id": 358599,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010706",
+    "date": "2025-09-17T20:40:00",
+    "utcDate": "2025-09-17T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358599"
+  },
+  {
+    "id": 358600,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-17T20:45:00",
+    "utcDate": "2025-09-17T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358600"
+  },
+  {
+    "id": 358529,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-17T21:00:00",
+    "utcDate": "2025-09-17T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358529"
+  },
+  {
+    "id": 358530,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-17T21:05:00",
+    "utcDate": "2025-09-17T11:05:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358530"
+  },
+  {
+    "id": 358548,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-17T21:20:00",
+    "utcDate": "2025-09-17T11:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358548"
+  },
+  {
+    "id": 358549,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-17T21:30:00",
+    "utcDate": "2025-09-17T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358549"
+  },
+  {
+    "id": 358554,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-17T21:40:00",
+    "utcDate": "2025-09-17T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358554"
+  },
+  {
+    "id": 358715,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-18T10:00:00",
+    "utcDate": "2025-09-18T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358715"
+  },
+  {
+    "id": 358716,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-18T10:00:00",
+    "utcDate": "2025-09-18T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358716"
+  },
+  {
+    "id": 358717,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-18T10:15:00",
+    "utcDate": "2025-09-18T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358717"
+  },
+  {
+    "id": 358718,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-18T10:15:00",
+    "utcDate": "2025-09-18T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358718"
+  },
+  {
+    "id": 357985,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-18T10:15:00",
+    "utcDate": "2025-09-18T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357985"
+  },
+  {
+    "id": 358719,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-18T10:20:00",
+    "utcDate": "2025-09-18T00:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358719"
+  },
+  {
+    "id": 358720,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-18T10:30:00",
+    "utcDate": "2025-09-18T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358720"
+  },
+  {
+    "id": 357986,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-18T10:30:00",
+    "utcDate": "2025-09-18T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357986"
+  },
+  {
+    "id": 358721,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-18T10:40:00",
+    "utcDate": "2025-09-18T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358721"
+  },
+  {
+    "id": 358722,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-18T11:00:00",
+    "utcDate": "2025-09-18T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358722"
+  },
+  {
+    "id": 358724,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-18T12:20:00",
+    "utcDate": "2025-09-18T02:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358724"
+  },
+  {
+    "id": 358723,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-18T12:30:00",
+    "utcDate": "2025-09-18T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358723"
+  },
+  {
+    "id": 358725,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-18T12:45:00",
+    "utcDate": "2025-09-18T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "AD",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358725"
+  },
+  {
+    "id": 358727,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-18T12:45:00",
+    "utcDate": "2025-09-18T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358727"
+  },
+  {
+    "id": 358728,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-18T12:45:00",
+    "utcDate": "2025-09-18T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358728"
+  },
+  {
+    "id": 358983,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-18T12:45:00",
+    "utcDate": "2025-09-18T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358983"
+  },
+  {
+    "id": 357988,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-18T13:00:00",
+    "utcDate": "2025-09-18T03:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357988"
+  },
+  {
+    "id": 358738,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-18T13:30:00",
+    "utcDate": "2025-09-18T03:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358738"
+  },
+  {
+    "id": 358730,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-18T13:40:00",
+    "utcDate": "2025-09-18T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358730"
+  },
+  {
+    "id": 358731,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-18T14:30:00",
+    "utcDate": "2025-09-18T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358731"
+  },
+  {
+    "id": 358732,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-18T15:15:00",
+    "utcDate": "2025-09-18T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358732"
+  },
+  {
+    "id": 358733,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-18T15:15:00",
+    "utcDate": "2025-09-18T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358733"
+  },
+  {
+    "id": 358734,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-18T15:15:00",
+    "utcDate": "2025-09-18T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358734"
+  },
+  {
+    "id": 358735,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-18T15:20:00",
+    "utcDate": "2025-09-18T05:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358735"
+  },
+  {
+    "id": 358729,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-18T15:30:00",
+    "utcDate": "2025-09-18T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358729"
+  },
+  {
+    "id": 357990,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-18T15:30:00",
+    "utcDate": "2025-09-18T05:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357990"
+  },
+  {
+    "id": 358736,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-18T15:45:00",
+    "utcDate": "2025-09-18T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358736"
+  },
+  {
+    "id": 358737,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-18T15:45:00",
+    "utcDate": "2025-09-18T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358737"
+  },
+  {
+    "id": 358739,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-18T16:40:00",
+    "utcDate": "2025-09-18T06:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358739"
+  },
+  {
+    "id": 358743,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-18T17:45:00",
+    "utcDate": "2025-09-18T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358743"
+  },
+  {
+    "id": 358740,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-18T18:00:00",
+    "utcDate": "2025-09-18T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358740"
+  },
+  {
+    "id": 358741,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-18T18:00:00",
+    "utcDate": "2025-09-18T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358741"
+  },
+  {
+    "id": 358742,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-18T18:00:00",
+    "utcDate": "2025-09-18T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358742"
+  },
+  {
+    "id": 358745,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-18T18:00:00",
+    "utcDate": "2025-09-18T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358745"
+  },
+  {
+    "id": 357992,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-18T18:00:00",
+    "utcDate": "2025-09-18T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357992"
+  },
+  {
+    "id": 358746,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-18T18:15:00",
+    "utcDate": "2025-09-18T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358746"
+  },
+  {
+    "id": 358744,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-18T18:30:00",
+    "utcDate": "2025-09-18T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358744"
+  },
+  {
+    "id": 358747,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-18T19:00:00",
+    "utcDate": "2025-09-18T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358747"
+  },
+  {
+    "id": 358748,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-18T19:40:00",
+    "utcDate": "2025-09-18T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358748"
+  },
+  {
+    "id": 358749,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-18T20:30:00",
+    "utcDate": "2025-09-18T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358749"
+  },
+  {
+    "id": 358750,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-18T20:30:00",
+    "utcDate": "2025-09-18T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358750"
+  },
+  {
+    "id": 358751,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-18T20:30:00",
+    "utcDate": "2025-09-18T10:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358751"
+  },
+  {
+    "id": 359014,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-18T20:40:00",
+    "utcDate": "2025-09-18T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359014"
+  },
+  {
+    "id": 358754,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-18T21:00:00",
+    "utcDate": "2025-09-18T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358754"
+  },
+  {
+    "id": 358755,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-18T21:20:00",
+    "utcDate": "2025-09-18T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358755"
+  },
+  {
+    "id": 358756,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-18T21:30:00",
+    "utcDate": "2025-09-18T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358756"
+  },
+  {
+    "id": 358753,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-18T21:30:00",
+    "utcDate": "2025-09-18T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358753"
+  },
+  {
+    "id": 358757,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-18T21:40:00",
+    "utcDate": "2025-09-18T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358757"
+  },
+  {
+    "id": 358758,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-19T10:00:00",
+    "utcDate": "2025-09-19T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358758"
+  },
+  {
+    "id": 358759,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-19T10:00:00",
+    "utcDate": "2025-09-19T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358759"
+  },
+  {
+    "id": 358762,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-19T10:05:00",
+    "utcDate": "2025-09-19T00:05:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358762"
+  },
+  {
+    "id": 358761,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-19T10:15:00",
+    "utcDate": "2025-09-19T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358761"
+  },
+  {
+    "id": 358134,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-19T10:15:00",
+    "utcDate": "2025-09-19T00:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358134"
+  },
+  {
+    "id": 358133,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-19T10:30:00",
+    "utcDate": "2025-09-19T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358133"
+  },
+  {
+    "id": 358763,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-19T10:30:00",
+    "utcDate": "2025-09-19T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358763"
+  },
+  {
+    "id": 358764,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-19T10:40:00",
+    "utcDate": "2025-09-19T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358764"
+  },
+  {
+    "id": 358760,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-19T10:40:00",
+    "utcDate": "2025-09-19T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358760"
+  },
+  {
+    "id": 358765,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-19T11:00:00",
+    "utcDate": "2025-09-19T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358765"
+  },
+  {
+    "id": 358766,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-19T12:20:00",
+    "utcDate": "2025-09-19T02:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358766"
+  },
+  {
+    "id": 358767,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-19T12:30:00",
+    "utcDate": "2025-09-19T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358767"
+  },
+  {
+    "id": 358770,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-19T12:45:00",
+    "utcDate": "2025-09-19T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358770"
+  },
+  {
+    "id": 358135,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-19T12:45:00",
+    "utcDate": "2025-09-19T02:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358135"
+  },
+  {
+    "id": 358771,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-19T13:10:00",
+    "utcDate": "2025-09-19T03:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358771"
+  },
+  {
+    "id": 358768,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-19T13:10:00",
+    "utcDate": "2025-09-19T03:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358768"
+  },
+  {
+    "id": 358772,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-19T13:15:00",
+    "utcDate": "2025-09-19T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358772"
+  },
+  {
+    "id": 358984,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-19T13:15:00",
+    "utcDate": "2025-09-19T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358984"
+  },
+  {
+    "id": 358773,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-19T13:40:00",
+    "utcDate": "2025-09-19T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358773"
+  },
+  {
+    "id": 358774,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-19T14:30:00",
+    "utcDate": "2025-09-19T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358774"
+  },
+  {
+    "id": 358776,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-19T15:15:00",
+    "utcDate": "2025-09-19T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358776"
+  },
+  {
+    "id": 358136,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-19T15:15:00",
+    "utcDate": "2025-09-19T05:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358136"
+  },
+  {
+    "id": 358778,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-19T15:20:00",
+    "utcDate": "2025-09-19T05:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358778"
+  },
+  {
+    "id": 358775,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-19T15:40:00",
+    "utcDate": "2025-09-19T05:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358775"
+  },
+  {
+    "id": 358779,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-19T15:45:00",
+    "utcDate": "2025-09-19T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358779"
+  },
+  {
+    "id": 358780,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-19T15:45:00",
+    "utcDate": "2025-09-19T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358780"
+  },
+  {
+    "id": 358781,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-19T15:45:00",
+    "utcDate": "2025-09-19T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358781"
+  },
+  {
+    "id": 358777,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-19T15:45:00",
+    "utcDate": "2025-09-19T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358777"
+  },
+  {
+    "id": 358782,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-19T16:40:00",
+    "utcDate": "2025-09-19T06:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358782"
+  },
+  {
+    "id": 358787,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-19T17:45:00",
+    "utcDate": "2025-09-19T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358787"
+  },
+  {
+    "id": 358784,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-19T18:00:00",
+    "utcDate": "2025-09-19T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358784"
+  },
+  {
+    "id": 358785,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-19T18:00:00",
+    "utcDate": "2025-09-19T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358785"
+  },
+  {
+    "id": 358786,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-19T18:00:00",
+    "utcDate": "2025-09-19T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358786"
+  },
+  {
+    "id": 358137,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-19T18:00:00",
+    "utcDate": "2025-09-19T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358137"
+  },
+  {
+    "id": 358789,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-19T18:15:00",
+    "utcDate": "2025-09-19T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358789"
+  },
+  {
+    "id": 358783,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-19T18:20:00",
+    "utcDate": "2025-09-19T08:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358783"
+  },
+  {
+    "id": 358788,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-19T18:20:00",
+    "utcDate": "2025-09-19T08:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358788"
+  },
+  {
+    "id": 358790,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-19T19:00:00",
+    "utcDate": "2025-09-19T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358790"
+  },
+  {
+    "id": 358791,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-19T19:40:00",
+    "utcDate": "2025-09-19T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358791"
+  },
+  {
+    "id": 358792,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-19T20:30:00",
+    "utcDate": "2025-09-19T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358792"
+  },
+  {
+    "id": 358841,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-19T20:40:00",
+    "utcDate": "2025-09-19T10:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358841"
+  },
+  {
+    "id": 358796,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-19T20:45:00",
+    "utcDate": "2025-09-19T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358796"
+  },
+  {
+    "id": 358793,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-19T20:50:00",
+    "utcDate": "2025-09-19T10:50:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358793"
+  },
+  {
+    "id": 358795,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-19T20:55:00",
+    "utcDate": "2025-09-19T10:55:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358795"
+  },
+  {
+    "id": 358797,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-19T21:00:00",
+    "utcDate": "2025-09-19T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358797"
+  },
+  {
+    "id": 358798,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-19T21:20:00",
+    "utcDate": "2025-09-19T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358798"
+  },
+  {
+    "id": 358799,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-19T21:30:00",
+    "utcDate": "2025-09-19T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358799"
+  },
+  {
+    "id": 358800,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-19T21:40:00",
+    "utcDate": "2025-09-19T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358800"
+  },
+  {
+    "id": 358803,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-20T10:00:00",
+    "utcDate": "2025-09-20T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358803"
+  },
+  {
+    "id": 359015,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-20T10:00:00",
+    "utcDate": "2025-09-20T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359015"
+  },
+  {
+    "id": 358996,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010330",
+    "date": "2025-09-20T10:10:00",
+    "utcDate": "2025-09-20T00:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358996"
+  },
+  {
+    "id": 358820,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-20T10:15:00",
+    "utcDate": "2025-09-20T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358820"
+  },
+  {
+    "id": 358138,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-20T10:15:00",
+    "utcDate": "2025-09-20T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358138"
+  },
+  {
+    "id": 358822,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-20T10:40:00",
+    "utcDate": "2025-09-20T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358822"
+  },
+  {
+    "id": 358802,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-20T10:45:00",
+    "utcDate": "2025-09-20T00:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358802"
+  },
+  {
+    "id": 358119,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-20T10:45:00",
+    "utcDate": "2025-09-20T00:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358119"
+  },
+  {
+    "id": 358120,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-20T11:00:00",
+    "utcDate": "2025-09-20T01:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358120"
+  },
+  {
+    "id": 358804,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-20T11:00:00",
+    "utcDate": "2025-09-20T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358804"
+  },
+  {
+    "id": 358998,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-20T11:50:00",
+    "utcDate": "2025-09-20T01:50:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358998"
+  },
+  {
+    "id": 358805,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-20T12:40:00",
+    "utcDate": "2025-09-20T02:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358805"
+  },
+  {
+    "id": 358824,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-20T12:40:00",
+    "utcDate": "2025-09-20T02:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358824"
+  },
+  {
+    "id": 358823,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-20T12:45:00",
+    "utcDate": "2025-09-20T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358823"
+  },
+  {
+    "id": 358834,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-20T12:45:00",
+    "utcDate": "2025-09-20T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358834"
+  },
+  {
+    "id": 358807,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-20T13:15:00",
+    "utcDate": "2025-09-20T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358807"
+  },
+  {
+    "id": 358121,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-20T13:20:00",
+    "utcDate": "2025-09-20T03:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358121"
+  },
+  {
+    "id": 358122,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-20T13:30:00",
+    "utcDate": "2025-09-20T03:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358122"
+  },
+  {
+    "id": 358825,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-20T13:40:00",
+    "utcDate": "2025-09-20T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358825"
+  },
+  {
+    "id": 358808,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-20T14:30:00",
+    "utcDate": "2025-09-20T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358808"
+  },
+  {
+    "id": 359013,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-20T14:30:00",
+    "utcDate": "2025-09-20T04:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359013"
+  },
+  {
+    "id": 358835,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-20T15:10:00",
+    "utcDate": "2025-09-20T05:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358835"
+  },
+  {
+    "id": 358811,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-20T15:30:00",
+    "utcDate": "2025-09-20T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358811"
+  },
+  {
+    "id": 358810,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-20T15:45:00",
+    "utcDate": "2025-09-20T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358810"
+  },
+  {
+    "id": 358826,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-20T15:45:00",
+    "utcDate": "2025-09-20T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358826"
+  },
+  {
+    "id": 358123,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-20T16:00:00",
+    "utcDate": "2025-09-20T06:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358123"
+  },
+  {
+    "id": 358124,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-20T16:00:00",
+    "utcDate": "2025-09-20T06:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358124"
+  },
+  {
+    "id": 358828,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-20T16:40:00",
+    "utcDate": "2025-09-20T06:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358828"
+  },
+  {
+    "id": 358836,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-20T17:45:00",
+    "utcDate": "2025-09-20T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358836"
+  },
+  {
+    "id": 358813,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-20T18:00:00",
+    "utcDate": "2025-09-20T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358813"
+  },
+  {
+    "id": 358814,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-20T18:00:00",
+    "utcDate": "2025-09-20T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358814"
+  },
+  {
+    "id": 358812,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-20T18:10:00",
+    "utcDate": "2025-09-20T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358812"
+  },
+  {
+    "id": 358829,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-20T18:15:00",
+    "utcDate": "2025-09-20T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358829"
+  },
+  {
+    "id": 358838,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-20T18:15:00",
+    "utcDate": "2025-09-20T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358838"
+  },
+  {
+    "id": 358815,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-20T18:30:00",
+    "utcDate": "2025-09-20T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358815"
+  },
+  {
+    "id": 358125,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-20T18:40:00",
+    "utcDate": "2025-09-20T08:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358125"
+  },
+  {
+    "id": 358830,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-20T19:00:00",
+    "utcDate": "2025-09-20T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358830"
+  },
+  {
+    "id": 358831,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-20T19:40:00",
+    "utcDate": "2025-09-20T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358831"
+  },
+  {
+    "id": 358837,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-20T20:20:00",
+    "utcDate": "2025-09-20T10:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358837"
+  },
+  {
+    "id": 358817,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-20T20:40:00",
+    "utcDate": "2025-09-20T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358817"
+  },
+  {
+    "id": 358818,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-20T21:00:00",
+    "utcDate": "2025-09-20T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358818"
+  },
+  {
+    "id": 358816,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-20T21:00:00",
+    "utcDate": "2025-09-20T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358816"
+  },
+  {
+    "id": 358832,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-20T21:15:00",
+    "utcDate": "2025-09-20T11:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358832"
+  },
+  {
+    "id": 358840,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-20T21:15:00",
+    "utcDate": "2025-09-20T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358840"
+  },
+  {
+    "id": 358819,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-20T21:20:00",
+    "utcDate": "2025-09-20T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358819"
+  },
+  {
+    "id": 358839,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-20T21:30:00",
+    "utcDate": "2025-09-20T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358839"
+  },
+  {
+    "id": 358833,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-20T21:40:00",
+    "utcDate": "2025-09-20T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358833"
+  },
+  {
+    "id": 358845,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-21T10:00:00",
+    "utcDate": "2025-09-21T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358845"
+  },
+  {
+    "id": 358997,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010330",
+    "date": "2025-09-21T10:00:00",
+    "utcDate": "2025-09-21T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358997"
+  },
+  {
+    "id": 358843,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-21T10:15:00",
+    "utcDate": "2025-09-21T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358843"
+  },
+  {
+    "id": 358844,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-21T10:15:00",
+    "utcDate": "2025-09-21T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358844"
+  },
+  {
+    "id": 358139,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-21T10:15:00",
+    "utcDate": "2025-09-21T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358139"
+  },
+  {
+    "id": 358126,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-21T10:30:00",
+    "utcDate": "2025-09-21T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358126"
+  },
+  {
+    "id": 358847,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-21T10:40:00",
+    "utcDate": "2025-09-21T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358847"
+  },
+  {
+    "id": 358846,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-21T10:45:00",
+    "utcDate": "2025-09-21T00:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358846"
+  },
+  {
+    "id": 358848,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-21T11:00:00",
+    "utcDate": "2025-09-21T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358848"
+  },
+  {
+    "id": 358127,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-21T11:00:00",
+    "utcDate": "2025-09-21T01:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358127"
+  },
+  {
+    "id": 358850,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-21T12:15:00",
+    "utcDate": "2025-09-21T02:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358850"
+  },
+  {
+    "id": 358999,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-21T12:30:00",
+    "utcDate": "2025-09-21T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358999"
+  },
+  {
+    "id": 358851,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-21T12:45:00",
+    "utcDate": "2025-09-21T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358851"
+  },
+  {
+    "id": 358852,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-21T12:45:00",
+    "utcDate": "2025-09-21T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358852"
+  },
+  {
+    "id": 358853,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-21T12:45:00",
+    "utcDate": "2025-09-21T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358853"
+  },
+  {
+    "id": 358854,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-21T13:10:00",
+    "utcDate": "2025-09-21T03:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358854"
+  },
+  {
+    "id": 358128,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-21T13:10:00",
+    "utcDate": "2025-09-21T03:10:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358128"
+  },
+  {
+    "id": 358129,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-21T13:30:00",
+    "utcDate": "2025-09-21T03:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358129"
+  },
+  {
+    "id": 358855,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-21T13:40:00",
+    "utcDate": "2025-09-21T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358855"
+  },
+  {
+    "id": 358856,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-21T14:30:00",
+    "utcDate": "2025-09-21T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358856"
+  },
+  {
+    "id": 358860,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-21T15:10:00",
+    "utcDate": "2025-09-21T05:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358860"
+  },
+  {
+    "id": 358857,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-21T15:15:00",
+    "utcDate": "2025-09-21T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358857"
+  },
+  {
+    "id": 358859,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-21T15:15:00",
+    "utcDate": "2025-09-21T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358859"
+  },
+  {
+    "id": 359001,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-21T15:15:00",
+    "utcDate": "2025-09-21T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359001"
+  },
+  {
+    "id": 358862,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-21T15:40:00",
+    "utcDate": "2025-09-21T05:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358862"
+  },
+  {
+    "id": 358130,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-21T15:40:00",
+    "utcDate": "2025-09-21T05:40:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358130"
+  },
+  {
+    "id": 358861,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-21T15:45:00",
+    "utcDate": "2025-09-21T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358861"
+  },
+  {
+    "id": 358131,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008379",
+    "date": "2025-09-21T16:00:00",
+    "utcDate": "2025-09-21T06:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358131"
+  },
+  {
+    "id": 358863,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-21T16:30:00",
+    "utcDate": "2025-09-21T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358863"
+  },
+  {
+    "id": 358868,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-21T17:40:00",
+    "utcDate": "2025-09-21T07:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358868"
+  },
+  {
+    "id": 359012,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-21T17:45:00",
+    "utcDate": "2025-09-21T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359012"
+  },
+  {
+    "id": 358864,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-21T18:00:00",
+    "utcDate": "2025-09-21T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358864"
+  },
+  {
+    "id": 358865,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-21T18:00:00",
+    "utcDate": "2025-09-21T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358865"
+  },
+  {
+    "id": 358866,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-21T18:00:00",
+    "utcDate": "2025-09-21T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358866"
+  },
+  {
+    "id": 358870,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-21T18:15:00",
+    "utcDate": "2025-09-21T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358870"
+  },
+  {
+    "id": 358132,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-21T18:20:00",
+    "utcDate": "2025-09-21T08:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358132"
+  },
+  {
+    "id": 358871,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-21T19:00:00",
+    "utcDate": "2025-09-21T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358871"
+  },
+  {
+    "id": 358872,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-21T19:30:00",
+    "utcDate": "2025-09-21T09:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358872"
+  },
+  {
+    "id": 358877,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-21T20:40:00",
+    "utcDate": "2025-09-21T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358877"
+  },
+  {
+    "id": 358874,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-21T20:40:00",
+    "utcDate": "2025-09-21T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358874"
+  },
+  {
+    "id": 358875,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-21T21:00:00",
+    "utcDate": "2025-09-21T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358875"
+  },
+  {
+    "id": 358878,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-21T21:00:00",
+    "utcDate": "2025-09-21T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358878"
+  },
+  {
+    "id": 358876,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-21T21:10:00",
+    "utcDate": "2025-09-21T11:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358876"
+  },
+  {
+    "id": 358873,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-21T21:10:00",
+    "utcDate": "2025-09-21T11:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358873"
+  },
+  {
+    "id": 358879,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-21T21:20:00",
+    "utcDate": "2025-09-21T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358879"
+  },
+  {
+    "id": 358880,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-21T21:30:00",
+    "utcDate": "2025-09-21T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358880"
+  },
+  {
+    "id": 358881,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-21T21:40:00",
+    "utcDate": "2025-09-21T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358881"
+  },
+  {
+    "id": 358649,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-22T10:00:00",
+    "utcDate": "2025-09-22T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358649"
+  },
+  {
+    "id": 358655,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-22T10:05:00",
+    "utcDate": "2025-09-22T00:05:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358655"
+  },
+  {
+    "id": 358650,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-22T10:15:00",
+    "utcDate": "2025-09-22T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358650"
+  },
+  {
+    "id": 358653,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-22T10:15:00",
+    "utcDate": "2025-09-22T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358653"
+  },
+  {
+    "id": 358707,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-22T10:15:00",
+    "utcDate": "2025-09-22T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358707"
+  },
+  {
+    "id": 358696,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-22T10:30:00",
+    "utcDate": "2025-09-22T00:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358696"
+  },
+  {
+    "id": 358711,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-22T10:30:00",
+    "utcDate": "2025-09-22T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358711"
+  },
+  {
+    "id": 358656,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-22T10:40:00",
+    "utcDate": "2025-09-22T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358656"
+  },
+  {
+    "id": 358700,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-22T10:45:00",
+    "utcDate": "2025-09-22T00:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358700"
+  },
+  {
+    "id": 358657,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-22T11:00:00",
+    "utcDate": "2025-09-22T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358657"
+  },
+  {
+    "id": 358658,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-22T12:30:00",
+    "utcDate": "2025-09-22T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358658"
+  },
+  {
+    "id": 358660,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-22T12:45:00",
+    "utcDate": "2025-09-22T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358660"
+  },
+  {
+    "id": 358662,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-22T12:45:00",
+    "utcDate": "2025-09-22T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358662"
+  },
+  {
+    "id": 358708,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-22T12:45:00",
+    "utcDate": "2025-09-22T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358708"
+  },
+  {
+    "id": 358985,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-22T12:45:00",
+    "utcDate": "2025-09-22T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358985"
+  },
+  {
+    "id": 358697,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-22T13:00:00",
+    "utcDate": "2025-09-22T03:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358697"
+  },
+  {
+    "id": 358701,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-22T13:15:00",
+    "utcDate": "2025-09-22T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358701"
+  },
+  {
+    "id": 358664,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-22T13:15:00",
+    "utcDate": "2025-09-22T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358664"
+  },
+  {
+    "id": 358665,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-22T13:40:00",
+    "utcDate": "2025-09-22T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358665"
+  },
+  {
+    "id": 358667,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-22T14:30:00",
+    "utcDate": "2025-09-22T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358667"
+  },
+  {
+    "id": 358670,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-22T15:15:00",
+    "utcDate": "2025-09-22T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358670"
+  },
+  {
+    "id": 358709,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-22T15:15:00",
+    "utcDate": "2025-09-22T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358709"
+  },
+  {
+    "id": 358698,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-22T15:30:00",
+    "utcDate": "2025-09-22T05:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358698"
+  },
+  {
+    "id": 358671,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-22T15:35:00",
+    "utcDate": "2025-09-22T05:35:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358671"
+  },
+  {
+    "id": 358672,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-22T15:45:00",
+    "utcDate": "2025-09-22T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358672"
+  },
+  {
+    "id": 358673,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-22T15:45:00",
+    "utcDate": "2025-09-22T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358673"
+  },
+  {
+    "id": 358674,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-22T15:45:00",
+    "utcDate": "2025-09-22T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358674"
+  },
+  {
+    "id": 358702,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-22T15:45:00",
+    "utcDate": "2025-09-22T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358702"
+  },
+  {
+    "id": 358676,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-22T16:40:00",
+    "utcDate": "2025-09-22T06:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358676"
+  },
+  {
+    "id": 358681,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-22T17:45:00",
+    "utcDate": "2025-09-22T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358681"
+  },
+  {
+    "id": 358710,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-22T18:00:00",
+    "utcDate": "2025-09-22T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358710"
+  },
+  {
+    "id": 358677,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-22T18:00:00",
+    "utcDate": "2025-09-22T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358677"
+  },
+  {
+    "id": 358678,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-22T18:00:00",
+    "utcDate": "2025-09-22T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358678"
+  },
+  {
+    "id": 358699,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-22T18:10:00",
+    "utcDate": "2025-09-22T08:10:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358699"
+  },
+  {
+    "id": 358713,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-22T18:15:00",
+    "utcDate": "2025-09-22T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358713"
+  },
+  {
+    "id": 358680,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-22T18:15:00",
+    "utcDate": "2025-09-22T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358680"
+  },
+  {
+    "id": 358703,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-22T18:30:00",
+    "utcDate": "2025-09-22T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358703"
+  },
+  {
+    "id": 358712,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-22T19:00:00",
+    "utcDate": "2025-09-22T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358712"
+  },
+  {
+    "id": 358686,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-22T19:40:00",
+    "utcDate": "2025-09-22T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358686"
+  },
+  {
+    "id": 358689,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-22T20:40:00",
+    "utcDate": "2025-09-22T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358689"
+  },
+  {
+    "id": 358705,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-22T20:45:00",
+    "utcDate": "2025-09-22T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358705"
+  },
+  {
+    "id": 358706,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-22T20:45:00",
+    "utcDate": "2025-09-22T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358706"
+  },
+  {
+    "id": 358882,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-22T20:45:00",
+    "utcDate": "2025-09-22T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358882"
+  },
+  {
+    "id": 358704,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-22T21:00:00",
+    "utcDate": "2025-09-22T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358704"
+  },
+  {
+    "id": 358692,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-22T21:00:00",
+    "utcDate": "2025-09-22T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358692"
+  },
+  {
+    "id": 358693,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-22T21:20:00",
+    "utcDate": "2025-09-22T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358693"
+  },
+  {
+    "id": 358691,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-22T21:30:00",
+    "utcDate": "2025-09-22T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358691"
+  },
+  {
+    "id": 358695,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-22T21:40:00",
+    "utcDate": "2025-09-22T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358695"
+  },
+  {
+    "id": 358884,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-23T10:00:00",
+    "utcDate": "2025-09-23T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358884"
+  },
+  {
+    "id": 358888,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-23T10:00:00",
+    "utcDate": "2025-09-23T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358888"
+  },
+  {
+    "id": 358883,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-23T10:10:00",
+    "utcDate": "2025-09-23T00:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358883"
+  },
+  {
+    "id": 358885,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-23T10:15:00",
+    "utcDate": "2025-09-23T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358885"
+  },
+  {
+    "id": 358887,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-23T10:15:00",
+    "utcDate": "2025-09-23T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358887"
+  },
+  {
+    "id": 358889,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-23T10:20:00",
+    "utcDate": "2025-09-23T00:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358889"
+  },
+  {
+    "id": 358890,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-23T10:30:00",
+    "utcDate": "2025-09-23T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358890"
+  },
+  {
+    "id": 358891,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-23T10:40:00",
+    "utcDate": "2025-09-23T00:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358891"
+  },
+  {
+    "id": 358886,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-23T10:45:00",
+    "utcDate": "2025-09-23T00:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358886"
+  },
+  {
+    "id": 358892,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-23T11:00:00",
+    "utcDate": "2025-09-23T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358892"
+  },
+  {
+    "id": 358894,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-23T12:30:00",
+    "utcDate": "2025-09-23T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358894"
+  },
+  {
+    "id": 358893,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-23T12:40:00",
+    "utcDate": "2025-09-23T02:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358893"
+  },
+  {
+    "id": 358896,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-23T12:45:00",
+    "utcDate": "2025-09-23T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358896"
+  },
+  {
+    "id": 358898,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-23T12:45:00",
+    "utcDate": "2025-09-23T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358898"
+  },
+  {
+    "id": 358899,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-23T13:00:00",
+    "utcDate": "2025-09-23T03:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358899"
+  },
+  {
+    "id": 358986,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-23T13:00:00",
+    "utcDate": "2025-09-23T03:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358986"
+  },
+  {
+    "id": 358900,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-23T13:15:00",
+    "utcDate": "2025-09-23T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358900"
+  },
+  {
+    "id": 358897,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-23T13:15:00",
+    "utcDate": "2025-09-23T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358897"
+  },
+  {
+    "id": 358901,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-23T13:40:00",
+    "utcDate": "2025-09-23T03:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358901"
+  },
+  {
+    "id": 358902,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-23T14:30:00",
+    "utcDate": "2025-09-23T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358902"
+  },
+  {
+    "id": 358903,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-23T15:15:00",
+    "utcDate": "2025-09-23T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358903"
+  },
+  {
+    "id": 358905,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-23T15:15:00",
+    "utcDate": "2025-09-23T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358905"
+  },
+  {
+    "id": 358906,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-23T15:30:00",
+    "utcDate": "2025-09-23T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358906"
+  },
+  {
+    "id": 358907,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-23T15:30:00",
+    "utcDate": "2025-09-23T05:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358907"
+  },
+  {
+    "id": 358908,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-23T15:45:00",
+    "utcDate": "2025-09-23T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358908"
+  },
+  {
+    "id": 358909,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-23T15:45:00",
+    "utcDate": "2025-09-23T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358909"
+  },
+  {
+    "id": 358910,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-23T15:45:00",
+    "utcDate": "2025-09-23T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358910"
+  },
+  {
+    "id": 358904,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-23T15:45:00",
+    "utcDate": "2025-09-23T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358904"
+  },
+  {
+    "id": 358911,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-23T16:40:00",
+    "utcDate": "2025-09-23T06:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358911"
+  },
+  {
+    "id": 358912,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-23T17:45:00",
+    "utcDate": "2025-09-23T07:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358912"
+  },
+  {
+    "id": 358918,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-23T18:00:00",
+    "utcDate": "2025-09-23T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358918"
+  },
+  {
+    "id": 358914,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-23T18:00:00",
+    "utcDate": "2025-09-23T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358914"
+  },
+  {
+    "id": 358915,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-23T18:00:00",
+    "utcDate": "2025-09-23T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358915"
+  },
+  {
+    "id": 358917,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-23T18:10:00",
+    "utcDate": "2025-09-23T08:10:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358917"
+  },
+  {
+    "id": 358913,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-23T18:10:00",
+    "utcDate": "2025-09-23T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358913"
+  },
+  {
+    "id": 358919,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-23T18:15:00",
+    "utcDate": "2025-09-23T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358919"
+  },
+  {
+    "id": 358916,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-23T18:30:00",
+    "utcDate": "2025-09-23T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "OC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358916"
+  },
+  {
+    "id": 358920,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-23T19:00:00",
+    "utcDate": "2025-09-23T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358920"
+  },
+  {
+    "id": 358921,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-23T19:40:00",
+    "utcDate": "2025-09-23T09:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358921"
+  },
+  {
+    "id": 358924,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-23T20:40:00",
+    "utcDate": "2025-09-23T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358924"
+  },
+  {
+    "id": 358925,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-23T20:40:00",
+    "utcDate": "2025-09-23T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358925"
+  },
+  {
+    "id": 358926,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-23T20:45:00",
+    "utcDate": "2025-09-23T10:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358926"
+  },
+  {
+    "id": 358923,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-23T20:45:00",
+    "utcDate": "2025-09-23T10:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358923"
+  },
+  {
+    "id": 358927,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-23T21:00:00",
+    "utcDate": "2025-09-23T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358927"
+  },
+  {
+    "id": 358922,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-23T21:00:00",
+    "utcDate": "2025-09-23T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358922"
+  },
+  {
+    "id": 358928,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-23T21:20:00",
+    "utcDate": "2025-09-23T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358928"
+  },
+  {
+    "id": 358929,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-23T21:30:00",
+    "utcDate": "2025-09-23T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358929"
+  },
+  {
+    "id": 358930,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-23T21:40:00",
+    "utcDate": "2025-09-23T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358930"
+  },
+  {
+    "id": 358932,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-24T10:00:00",
+    "utcDate": "2025-09-24T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "MatM",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358932"
+  },
+  {
+    "id": 358936,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-24T10:00:00",
+    "utcDate": "2025-09-24T00:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358936"
+  },
+  {
+    "id": 358931,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010383",
+    "date": "2025-09-24T10:10:00",
+    "utcDate": "2025-09-24T00:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358931"
+  },
+  {
+    "id": 358934,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-24T10:15:00",
+    "utcDate": "2025-09-24T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358934"
+  },
+  {
+    "id": 358935,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-24T10:15:00",
+    "utcDate": "2025-09-24T00:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358935"
+  },
+  {
+    "id": 358938,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-24T10:20:00",
+    "utcDate": "2025-09-24T00:20:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358938"
+  },
+  {
+    "id": 358937,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010467",
+    "date": "2025-09-24T10:30:00",
+    "utcDate": "2025-09-24T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "LStar",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358937"
+  },
+  {
+    "id": 358973,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-24T10:30:00",
+    "utcDate": "2025-09-24T00:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358973"
+  },
+  {
+    "id": 358933,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-24T10:45:00",
+    "utcDate": "2025-09-24T00:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "PRAMS"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358933"
+  },
+  {
+    "id": 358939,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010246",
+    "date": "2025-09-24T11:00:00",
+    "utcDate": "2025-09-24T01:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358939"
+  },
+  {
+    "id": 358940,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-24T12:30:00",
+    "utcDate": "2025-09-24T02:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358940"
+  },
+  {
+    "id": 358941,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008333",
+    "date": "2025-09-24T12:40:00",
+    "utcDate": "2025-09-24T02:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358941"
+  },
+  {
+    "id": 358944,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010610",
+    "date": "2025-09-24T12:45:00",
+    "utcDate": "2025-09-24T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358944"
+  },
+  {
+    "id": 358945,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-24T12:45:00",
+    "utcDate": "2025-09-24T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358945"
+  },
+  {
+    "id": 358987,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010397",
+    "date": "2025-09-24T12:45:00",
+    "utcDate": "2025-09-24T02:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358987"
+  },
+  {
+    "id": 358974,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-24T13:00:00",
+    "utcDate": "2025-09-24T03:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358974"
+  },
+  {
+    "id": 358946,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-24T13:10:00",
+    "utcDate": "2025-09-24T03:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358946"
+  },
+  {
+    "id": 358942,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-24T13:15:00",
+    "utcDate": "2025-09-24T03:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358942"
+  },
+  {
+    "id": 358947,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-24T13:30:00",
+    "utcDate": "2025-09-24T03:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358947"
+  },
+  {
+    "id": 358948,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-24T14:30:00",
+    "utcDate": "2025-09-24T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358948"
+  },
+  {
+    "id": 358950,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009618",
+    "date": "2025-09-24T15:15:00",
+    "utcDate": "2025-09-24T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358950"
+  },
+  {
+    "id": 358951,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-24T15:15:00",
+    "utcDate": "2025-09-24T05:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358951"
+  },
+  {
+    "id": 358952,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-24T15:30:00",
+    "utcDate": "2025-09-24T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358952"
+  },
+  {
+    "id": 358975,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-24T15:30:00",
+    "utcDate": "2025-09-24T05:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358975"
+  },
+  {
+    "id": 358955,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009351",
+    "date": "2025-09-24T15:40:00",
+    "utcDate": "2025-09-24T05:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358955"
+  },
+  {
+    "id": 358953,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008564",
+    "date": "2025-09-24T15:45:00",
+    "utcDate": "2025-09-24T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358953"
+  },
+  {
+    "id": 358954,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-24T15:45:00",
+    "utcDate": "2025-09-24T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358954"
+  },
+  {
+    "id": 358949,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-24T15:45:00",
+    "utcDate": "2025-09-24T05:45:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358949"
+  },
+  {
+    "id": 358956,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-24T16:30:00",
+    "utcDate": "2025-09-24T06:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358956"
+  },
+  {
+    "id": 358961,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-24T17:40:00",
+    "utcDate": "2025-09-24T07:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358961"
+  },
+  {
+    "id": 358962,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010184",
+    "date": "2025-09-24T18:00:00",
+    "utcDate": "2025-09-24T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358962"
+  },
+  {
+    "id": 358976,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009403",
+    "date": "2025-09-24T18:00:00",
+    "utcDate": "2025-09-24T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358976"
+  },
+  {
+    "id": 358958,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-24T18:00:00",
+    "utcDate": "2025-09-24T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358958"
+  },
+  {
+    "id": 358959,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-24T18:00:00",
+    "utcDate": "2025-09-24T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358959"
+  },
+  {
+    "id": 358960,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009718",
+    "date": "2025-09-24T18:10:00",
+    "utcDate": "2025-09-24T08:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358960"
+  },
+  {
+    "id": 358963,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-24T18:15:00",
+    "utcDate": "2025-09-24T08:15:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358963"
+  },
+  {
+    "id": 358957,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-24T18:30:00",
+    "utcDate": "2025-09-24T08:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358957"
+  },
+  {
+    "id": 358964,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007688",
+    "date": "2025-09-24T19:00:00",
+    "utcDate": "2025-09-24T09:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358964"
+  },
+  {
+    "id": 358140,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008334",
+    "date": "2025-09-24T19:30:00",
+    "utcDate": "2025-09-24T09:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358140"
+  },
+  {
+    "id": 358977,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010700",
+    "date": "2025-09-24T20:30:00",
+    "utcDate": "2025-09-24T10:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 07",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358977"
+  },
+  {
+    "id": 358965,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010678",
+    "date": "2025-09-24T20:40:00",
+    "utcDate": "2025-09-24T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358965"
+  },
+  {
+    "id": 358967,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010666",
+    "date": "2025-09-24T20:40:00",
+    "utcDate": "2025-09-24T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358967"
+  },
+  {
+    "id": 358968,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010707",
+    "date": "2025-09-24T20:40:00",
+    "utcDate": "2025-09-24T10:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 04",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358968"
+  },
+  {
+    "id": 358969,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008335",
+    "date": "2025-09-24T21:00:00",
+    "utcDate": "2025-09-24T11:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "XTREME",
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358969"
+  },
+  {
+    "id": 358966,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009813",
+    "date": "2025-09-24T21:00:00",
+    "utcDate": "2025-09-24T11:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 09",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358966"
+  },
+  {
+    "id": 358970,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010233",
+    "date": "2025-09-24T21:20:00",
+    "utcDate": "2025-09-24T11:20:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358970"
+  },
+  {
+    "id": 358971,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010412",
+    "date": "2025-09-24T21:30:00",
+    "utcDate": "2025-09-24T11:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358971"
+  },
+  {
+    "id": 358972,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00009498",
+    "date": "2025-09-24T21:40:00",
+    "utcDate": "2025-09-24T11:40:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "AD",
+      "CC",
+      "MOW"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 08",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358972"
+  },
+  {
+    "id": 359003,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T08:15:00",
+    "utcDate": "2025-09-24T22:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359003"
+  },
+  {
+    "id": 359019,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T11:45:00",
+    "utcDate": "2025-09-25T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359019"
+  },
+  {
+    "id": 359016,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T14:15:00",
+    "utcDate": "2025-09-25T04:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359016"
+  },
+  {
+    "id": 358981,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T17:45:00",
+    "utcDate": "2025-09-25T07:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358981"
+  },
+  {
+    "id": 359017,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T18:00:00",
+    "utcDate": "2025-09-25T08:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=359017"
+  },
+  {
+    "id": 358980,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:10:00",
+    "utcDate": "2025-09-25T11:10:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 06",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358980"
+  },
+  {
+    "id": 358627,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:15:00",
+    "utcDate": "2025-09-25T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358627"
+  },
+  {
+    "id": 358979,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-25T21:30:00",
+    "utcDate": "2025-09-25T11:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 01",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358979"
+  },
+  {
+    "id": 358628,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010652",
+    "date": "2025-09-26T21:15:00",
+    "utcDate": "2025-09-26T11:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358628"
+  },
+  {
+    "id": 357430,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00007681",
+    "date": "2025-09-27T09:30:00",
+    "utcDate": "2025-09-26T23:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "AD",
+      "CC",
+      "SS"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357430"
+  },
+  {
+    "id": 358160,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-09T10:00:00",
+    "utcDate": "2025-10-08T23:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358160"
+  },
+  {
+    "id": 358161,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-09T12:45:00",
+    "utcDate": "2025-10-09T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358161"
+  },
+  {
+    "id": 358162,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-09T15:30:00",
+    "utcDate": "2025-10-09T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358162"
+  },
+  {
+    "id": 357367,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010694",
+    "date": "2025-10-09T17:30:00",
+    "utcDate": "2025-10-09T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357367"
+  },
+  {
+    "id": 358163,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-09T18:15:00",
+    "utcDate": "2025-10-09T07:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358163"
+  },
+  {
+    "id": 358164,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-09T21:00:00",
+    "utcDate": "2025-10-09T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358164"
+  },
+  {
+    "id": 358165,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-10T10:00:00",
+    "utcDate": "2025-10-09T23:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358165"
+  },
+  {
+    "id": 358166,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-10T12:45:00",
+    "utcDate": "2025-10-10T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358166"
+  },
+  {
+    "id": 358167,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-10T15:30:00",
+    "utcDate": "2025-10-10T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358167"
+  },
+  {
+    "id": 357373,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010694",
+    "date": "2025-10-10T17:30:00",
+    "utcDate": "2025-10-10T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357373"
+  },
+  {
+    "id": 358168,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-10T18:15:00",
+    "utcDate": "2025-10-10T07:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358168"
+  },
+  {
+    "id": 358169,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-10T21:00:00",
+    "utcDate": "2025-10-10T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358169"
+  },
+  {
+    "id": 358170,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-11T10:00:00",
+    "utcDate": "2025-10-10T23:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358170"
+  },
+  {
+    "id": 358171,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-11T12:45:00",
+    "utcDate": "2025-10-11T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358171"
+  },
+  {
+    "id": 358172,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-11T15:30:00",
+    "utcDate": "2025-10-11T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358172"
+  },
+  {
+    "id": 357379,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010694",
+    "date": "2025-10-11T17:30:00",
+    "utcDate": "2025-10-11T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357379"
+  },
+  {
+    "id": 358173,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-11T18:15:00",
+    "utcDate": "2025-10-11T07:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358173"
+  },
+  {
+    "id": 358174,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-11T21:00:00",
+    "utcDate": "2025-10-11T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358174"
+  },
+  {
+    "id": 358175,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-12T10:00:00",
+    "utcDate": "2025-10-11T23:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358175"
+  },
+  {
+    "id": 358176,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-12T12:45:00",
+    "utcDate": "2025-10-12T01:45:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358176"
+  },
+  {
+    "id": 358177,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-12T15:30:00",
+    "utcDate": "2025-10-12T04:30:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358177"
+  },
+  {
+    "id": 357385,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010694",
+    "date": "2025-10-12T17:30:00",
+    "utcDate": "2025-10-12T06:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=357385"
+  },
+  {
+    "id": 358178,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-12T18:15:00",
+    "utcDate": "2025-10-12T07:15:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358178"
+  },
+  {
+    "id": 358179,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00008567",
+    "date": "2025-10-12T21:00:00",
+    "utcDate": "2025-10-12T10:00:00+00:00",
+    "typeId": "XTREME",
+    "originalTags": [
+      "DAYBEDS",
+      "RC",
+      "XTREME",
+      "DBOX Rows"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Xtremescreen 05",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358179"
+  },
+  {
+    "id": 356981,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010662",
+    "date": "2025-10-17T19:00:00",
+    "utcDate": "2025-10-17T08:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 02",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=356981"
+  },
+  {
+    "id": 358143,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-23T18:30:00",
+    "utcDate": "2025-10-23T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358143"
+  },
+  {
+    "id": 358144,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-24T16:00:00",
+    "utcDate": "2025-10-24T05:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358144"
+  },
+  {
+    "id": 358145,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-24T18:30:00",
+    "utcDate": "2025-10-24T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358145"
+  },
+  {
+    "id": 358146,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-25T16:00:00",
+    "utcDate": "2025-10-25T05:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358146"
+  },
+  {
+    "id": 358147,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-25T18:30:00",
+    "utcDate": "2025-10-25T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358147"
+  },
+  {
+    "id": 358148,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-26T16:00:00",
+    "utcDate": "2025-10-26T05:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358148"
+  },
+  {
+    "id": 358149,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010636",
+    "date": "2025-10-26T18:30:00",
+    "utcDate": "2025-10-26T07:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "3D",
+      "RC"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 03",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=358149"
+  },
+  {
+    "id": 347410,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010272",
+    "date": "2025-12-06T12:30:00",
+    "utcDate": "2025-12-06T01:30:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "SPECEVENT"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=347410"
+  },
+  {
+    "id": 347411,
+    "cinemaId": "WESCIN",
+    "movieId": "HO00010272",
+    "date": "2025-12-07T10:00:00",
+    "utcDate": "2025-12-06T23:00:00+00:00",
+    "typeId": "STANDARD",
+    "originalTags": [
+      "RC",
+      "SPECEVENT"
+    ],
+    "disabled": false,
+    "allocatedSeating": true,
+    "discount": false,
+    "screenName": "Cinema 10",
+    "operator": "WES",
+    "link": "/orders/tickets?cinemaId=WESCIN&sessionId=347411"
+  }
+]
